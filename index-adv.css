@@ -1,0 +1,61 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: white;
+  color: black;
+}
+
+#allwords {
+  width: 400px;
+  margin-left: 117px;
+  margin-top: 7px;
+  background-color: none;
+  height: 27px;
+}
+
+#thisword {
+  width: 400px;
+  margin-left: 45px;
+  margin-top: 7px;
+  background-color: none;
+  height: 27px;
+}
+
+#anythese {
+  width: 400px;
+  margin-left: 90px;
+  margin-top: 7px;
+  background-color: none;
+  height: 27px;
+}
+
+#nonofthese {
+  width: 400px;
+  margin-left: 89px;
+  margin-top: 7px;
+  background-color: none;
+  height: 27px;
+}
+
+#advbutton {
+  margin-left: 521px;
+  margin-top: 7px;
+  background-color: #8AB4F8;
+  height: 33PX;
+  border-color: #8AB4F8;
+  color: white;
+}
+
+.pagelink {
+  margin-top: 4px;
+  border-radius: 10px;
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 10;
+  width: 20;
+}
+
+.pagelink:hover {
+  background-color: black;
+  color: white;
+}/*# sourceMappingURL=index-adv.css.map */

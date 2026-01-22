@@ -1,0 +1,78 @@
+$width:400px;
+
+$TopDis:7px;
+
+$height : 27px;
+
+$inputcolor: none;
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: black; 
+}
+#allwords{
+
+    width:$width ;
+    margin-left: 117px;
+    margin-top: $TopDis;
+    background-color: $inputcolor;
+    height:$height ;
+}
+
+#thisword{
+
+    width:$width ;
+    margin-left: 45px;
+    margin-top: $TopDis;
+    background-color: $inputcolor;
+    height:$height ;
+}
+
+
+#anythese{
+
+    width:$width ;
+    margin-left: 90px;
+    margin-top: $TopDis;
+    background-color: $inputcolor;
+    height:$height ;
+}
+
+#nonofthese{
+
+    width:$width ;
+    margin-left: 89px;
+    margin-top: $TopDis;
+    background-color: $inputcolor;
+    height:$height ;
+}
+
+#advbutton{
+
+    margin-left:521px;
+    margin-top: 7px; 
+    background-color: #8AB4F8 ;
+    height:33PX;
+    border-color:#8AB4F8 ;
+    color:white;
+}
+
+.pagelink{
+
+    margin-top:4px; 
+    border-radius: 10px ; 
+    position:absolute ; 
+    top: 0; 
+    right: 0;
+    height:10 ;
+    width: 20 ;
+
+} 
+
+.pagelink:hover {
+
+     background-color:black ;
+     color: white;
+
+}
