@@ -1,0 +1,85 @@
+
+
+
+
+            h1 {
+                 text-align :  center ;
+                  
+                 letter-spacing : -9px ;
+                    
+                 margin-top: 3em;
+                   
+                 font-size: 4.4em ;
+
+                
+            }
+
+           form{
+
+            text-align: center;
+            
+           }
+          
+           #bar {
+            border-radius: 30px;
+            width: 500px ;
+            height: 32px;
+            padding-left: 10px;
+            padding-right: 10px;
+            padding-bottom: 4px;
+            padding-top: 4px;
+            box-sizing: border-box;
+            margin-top: -9px;
+           
+           }
+
+           #button{
+                width: 150px;
+                height: 32px;
+                margin-top: 5px;
+                border-radius: 40px;
+               
+            }
+
+            #feelingbutton{
+               width: 150px;
+               height: 32px;
+               margin-top: 20px;
+               border-radius: 40px;
+               
+            }
+
+
+
+            .pagelink {
+                 border-radius: 10px ; 
+                 position:absolute ; 
+                 top: 0; 
+                 right: 0; 
+                 margin-top:5px;
+                 height:10 ;
+                 width: 20 ;
+
+            }
+
+            .pagelink:hover {
+
+                  background-color:black ;
+                    color: white;
+
+                
+            }
+
+            #button:hover {
+                 background-color:black ;
+                 color: white;
+
+
+            }
+
+            #feelingbutton:hover {
+                background-color:black ;
+                 color: white;
+
+
+            }
